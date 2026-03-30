@@ -2,9 +2,16 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>Home</title>
 </head>
 <body>
+    <p>This is the home page</p>
+    <a th:href="@{/register}">Register account</a>
+    <a th:href="@{/login}">Logga in</a>
 
+
+    <p th:if="${param.logout}">
+        You have logged out
+    </p>
 </body>
 </html>

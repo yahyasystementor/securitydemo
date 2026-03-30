@@ -2,9 +2,33 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>Register</title>
 </head>
 <body>
+    <h1>Resister account</h1>
 
+    <p th:if="${error}" th:text="${error}"></p>
+
+    <form th:action="@{/register}" th:object="${registerForm}" method="post">
+        <div>
+            <label for="username">Username</label>
+            <input type="text" id="username" th:field="*{username}">
+        </div>
+
+        <div>
+            <label for="password">Password</label>
+            <input type="password" id="password" th:field="*{password}">
+        </div>
+
+        <div>
+            <label for="role">Role</label>
+            <select id="role" th:field="*{role}">
+                <option value="USER">USER</option>
+                <option value="ADMIN">ADMIN</option>
+            </select>
+        </div>
+        <button type="submit">Create account</button>
+
+    </form>
 </body>
 </html>

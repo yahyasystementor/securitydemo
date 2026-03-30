@@ -2,9 +2,20 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>Profile</title>
 </head>
 <body>
+    <h1>Profile</h1>
+    <p>You are logged in as: <span th:text="${username}"></span></p>
+
+    <a th:href="@{/admin}">Go to admin page</a>
+
+    <br>
+    <br>
+
+    <form th:action="@{/logout}" method="post">
+        <button type="submit">Logout</button>
+    </form>
 
 </body>
 </html>
